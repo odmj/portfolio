@@ -9,4 +9,4 @@ Voici mon portfolio, voici ce que je peux faire.
 
 - [Seguimiento de roadtrip con GeoTracker, tratamiento y análisis de datos. IoT - FABRIC – Python](https://github.com/odmj/fabric-geotracker)
 
-- [Sistema de riego autónomo con ESP32 y persistencia de datos IoT - FABRIC – Python](https://github.com/odmj/sistema-riego-esp32.git)
+- [Sistema de riego autónomo con ESP32 y persistencia de datos. IoT - FABRIC – Python](https://github.com/odmj/sistema-riego-esp32.git)
